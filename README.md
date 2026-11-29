@@ -12,7 +12,7 @@ I build backend-heavy products: APIs, cloud services and the UIs around them. Th
 | Project | What it is | Stack |
 |---|---|---|
 | [**Offvault**](https://github.com/mguruk/offvault) | Offline Android privacy toolkit: encrypted vault, metadata remover, smart redaction, PDF lock, compress. **No internet permission**, so nothing leaves the phone. | Android · on-device ML (OCR) |
-| **NIFTY Signal Bot** *(private)* | Intraday indicator alerts for NIFTY, sent to Telegram. Analysis only; trades are placed manually. | Python · Market data APIs · Telegram Bot API |
+| **NIFTY Signal Bot** *(private)* | Intraday indicator alerts for NIFTY, sent to Telegram. Analysis only; trades are placed manually. | Market data API · Telegram Bot API |
 | **Monsoon Rider** *(in progress)* | 3D Android game: a delivery rider dodging Bangalore monsoon traffic. | Godot 4 |
 | **startup-ideas** *(coming soon)* | My shortlist of Y Combinator RFS ideas a solo dev can actually build, with MVP plans. | Markdown |
 
